@@ -2,6 +2,10 @@
   "name": "@lvce-editor/import-script",
   "version": "0.0.0-dev",
   "description": "Dynamically import a module with helpful error messages in case the import fails",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lvce-editor/import-script.git"
+  },
   "main": "src/index.js",
   "type": "module",
   "types": "src/index.d.ts",
